@@ -2,7 +2,7 @@
 
 Personal landing page for Nairi Oganesian, sales representative at Pro Vinyl and Aluminum Fencing. A single static page: `index.html` (inline CSS and JS, no build step) plus images in `img/`.
 
-Status: draft. The domain is not chosen yet, so `canonical` and `og:image` in `index.html` are placeholders.
+Live at https://nairiogan.github.io/nairi-fencing-expert/ (GitHub Pages, main branch). When a custom domain is connected, update `canonical`, `og:url` and the image URLs in `<head>` of `index.html`.
 
 ## Run locally
 
